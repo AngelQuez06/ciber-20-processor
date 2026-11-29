@@ -1,0 +1,14 @@
+# Excel temporary & local files
+~$*.xlsx
+~$*.xls
+docs/Tabla_*.xlsx
+
+# Logisim backups & autosaves
+*.circ~
+*.circ.bak
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
